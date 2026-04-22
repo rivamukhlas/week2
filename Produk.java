@@ -1,10 +1,10 @@
 package basee;
 
 public class Produk {
-    public String nama;
+    private String nama;
     public String kategori;
-    public double harga;
-    public int stok;
+    private double harga;
+    private int stok;
 
     public Produk (String nama, double harga, int stok, String kategori){
         this.nama = nama;
@@ -12,6 +12,20 @@ public class Produk {
         this.stok = stok;
         this.kategori = kategori;
     }
+
+
+    public String getNama(){
+        return nama;
+    }
+
+    public double getHarga(){
+        return harga;
+    }
+
+    public int getStok(){
+        return stok;
+    }
+
 
 public void tampilInfo(){
     System.out.println("Produk      : " + nama);
