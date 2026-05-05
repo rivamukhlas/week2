@@ -1,5 +1,3 @@
-package basee;
-
 public class Produk {
     private String nama;
     public String kategori;
