@@ -5,14 +5,16 @@ public class Elektronik extends Produk {
         this.garansi = garansi;
     }
 
-    public void tampilData() {
+    @Override
+    public void tampilInfo() {
+        System.out.println("Elektronik");
         super.tampilInfo();
-        System.out.println("Garansi     : " + garansi + " bulan");
+        System.out.println("Masa Expired: " + garansi + " Hari");
     }
 
     public void setGaransi(int garansi) {
         if (garansi > 0) {
-            System.out.println("Masa Garansi Tidak Boleh Negatif");
+            System.out.println("Masa Expired Tidak Boleh Negatif");
         } else {
             this.garansi = garansi;
         }
