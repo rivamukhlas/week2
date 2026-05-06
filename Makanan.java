@@ -1,10 +1,26 @@
-public class Makanan extends Produk {
-    private int expired;
+//__ Superclass______________________
 
-    public Makanan(String nama, double harga, int stok, String kategori, int expired) {
-        super(nama, harga, stok, kategori);
-        this.expired = expired;
+// ___ Subclass 1: Elekrtonik ______________________
+
+// ___ Subclass 2: Makanan ______________________
+class Makanan extends Produk {
+    private String Produk;
+    private String kategori;
+
+    public Makanan(String nama, double harga, int stok, String kategori, String kadaluwarsa) {
+        super(nama, harga, stok);
+        this.kadaluwarsa = kadaluwarsa;
+        this.kategori = kategori;
     }
+
+    public String getKadaluwarsa() {
+        return kadaluwarsa;
+    }
+
+    public String getKategori() {
+        return kategori;
+    }
+    
 
     @Override
     public void tampilInfo() {
