@@ -20,11 +20,14 @@ class Elektronik extends Produk {
     // OVERRIDING tampilInfo() - versi Elektronik
     @Override
     public void tampilInfo() {
-        System.out.println("Elektronik");
-        super.tampilInfo();
-        System.out.println("Masa Expired: " + garansi + " Hari");
+        System.out.println("ELEKTRONIK");
+        System.out.println("Nama: " + getNama());
+        // super.tampilInfo() akan menampilkan harga, stok, dan kategori
+        System.out.println("Merek: " + merek);
+        System.out.println("Garansi: " + garansiTahun + " Tahun");
+        System.out.println("-----------");
     }
-
+    // OVERRIDING hitungPajak()
     public void setGaransi(int garansi) {
         if (garansi > 0) {
             System.out.println("Masa Expired Tidak Boleh Negatif");
