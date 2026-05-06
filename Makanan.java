@@ -20,14 +20,18 @@ class Makanan extends Produk {
     public String getKategori() {
         return kategori;
     }
-    
 
+    // // OVERRIDING tampilInfo() - versi Makanan
     @Override
+    // // abstract + override adalah bentuk yang berbeda dengan wajib menggunakan method
     public void tampilInfo() {
-        System.out.println("Makanan");
-        super.tampilInfo();
-        System.out.println("Masa Expired: " + expired + " hari");
+        System.out.println("MAKANAN");
+
+        System.out.println("Kategori :" + kategori);
+        System.out.println("Kadaluwarsa : " +Kadaluwarsa());
+        System.out.println("_________");
     }
+
 
     public void setExpired(int expired) {
         if (expired > 0) {
