@@ -40,6 +40,10 @@ class Makanan extends Produk {
             return 0; 
         }
     
+        // versi 2 - diskon dengan persentasr custom
+        public double hitungDiskon(int jumlahBeli, double persenDiskon) {  
+                return hitungTotalHarga(jumlahBeli) * (persenDiskon / 100);
+        }
 
 
     public void setExpired(int expired) {
