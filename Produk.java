@@ -1,14 +1,12 @@
-public class Produk {
+abstract class Produk {
     private String nama;
-    public String kategori;
     private double harga;
     private int stok;
 
-    public Produk (String nama, double harga, int stok, String kategori){
+    public Produk (String nama, double harga, int stok){
         this.nama = nama;
         this.harga = harga;
         this.stok = stok;
-        this.kategori = kategori;
     }
 
 
