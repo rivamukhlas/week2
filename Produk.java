@@ -9,7 +9,6 @@ abstract class Produk {
         this.stok = stok;
     }
 
-
     public String getNama(){
         return nama;
     }
@@ -31,11 +30,21 @@ abstract class Produk {
         this.stok = stok;
     }
 
-public void tampilInfo(){
-    System.out.println("Produk      : " + nama);
-    System.out.println("Kategori    : " + kategori);
-    System.out.println("Harga       : Rp" + harga);
-    System.out.println("Stok        : " + stok);
-    System.out.println("-------------------");
-}
+    public void beli(int jumlahBeli) {
+        if (jumlahBeli <= 0) {
+            System.out.println("Jumlah beli harus lebih dari 0");
+            return;
+        } 
+        if (jumlahBeli > stok) {
+            System.out.println("Stok"+ nama + " tidak cukup! Stok tersisa: " + stok);
+            return;
+        }
+        stok -= jumlahBeli;
+        System.out.println(" Beli " + nama + "x" + jumlahBeli + "= Rp" + hitungTotalHarga(jumlahBeli) + " | Sisa stok: " + stok);
+    }
+
+    public abstract void tampilInfo();
+
+    public abstract double hitungPajak(double harga);
+
 }
