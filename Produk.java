@@ -21,9 +21,12 @@ abstract class Produk {
         return stok;
     }
 
-    
     public void setHarga(double harga){
         this.harga = harga;
+    }
+
+    public double hitungTotalHarga(int jumlahBeli) {
+        return harga * jumlahBeli;
     }
 
     public void setStok(int stok){
