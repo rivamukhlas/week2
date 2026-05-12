@@ -42,6 +42,10 @@ public class Main {
         System.out.println("Diskon : Rp" + indomie.hitungDiskon(10));
         System.out.println("Total : Rp" + indomie.hitungHargaSetelahDiskon(10));
 
-        
+       // versi 2 - diskon custom 15% (misal promo khusus)
+        System.out.println("\nRoti x5 (diskon custom 15%)");
+        System.out.println("Subtotal : Rp" + roti.hitungTotalHarga(5));
+        System.out.println("Diskon : Rp" + roti.hitungDiskon(5, 15));
+        System.out.println("Total : Rp" + roti.hitungHargaSetelahDiskon(5, 15)); 
     }
 }
