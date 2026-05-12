@@ -32,5 +32,9 @@ public class Main {
         System.out.println("Subtotal : Rp" + hp.hitungTotalHarga(2));
         System.out.println("Pajak : Rp" + pajakHpCustom);
         System.out.println("Total : Rp" + (hp.hitungHargaSetelahPajak(2) + pajakCustom));
+
+        //--Overloading hitungDiskon()----------------------
+        System.out.println("\n=== RINCIAN DISKON MAKANAN ===");
+        
     }
 }
