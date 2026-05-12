@@ -15,4 +15,8 @@ public class Main {
         indomie.tampilInfo(); // versi Makanan
         roti.tampilInfo(); // versi Makanan
     }
+        //--Overloading hitungPajak()----------------------
+        System.out.println("=== RINCIAN PAJAK ELEKTRONIK ===");
+
+        
 }
