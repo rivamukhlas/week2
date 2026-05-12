@@ -25,4 +25,12 @@ public class Main {
         System.out.println("Subtotal : Rp" + laptop.hitungTotalHarga(1));
         System.out.println("Pajak : Rp" + pajakLaptop);
         System.out.println("Total : Rp" + totalLaptop);
+
+        // Versi 2 - pajak custom 5% (misal barang impor khusus)
+        double pajakHpCustom = hp.hitungPajak(2);
+        System.out.println("\nHP Samsungx2 (pajak custom 5%)");
+        System.out.println("Subtotal : Rp" + hp.hitungTotalHarga(2));
+        System.out.println("Pajak : Rp" + pajakHpCustom);
+        System.out.println("Total : Rp" + (hp.hitungHargaSetelahPajak(2) + pajakCustom));
+    }
 }
