@@ -35,6 +35,13 @@ public class Main {
 
         //--Overloading hitungDiskon()----------------------
         System.out.println("\n=== RINCIAN DISKON MAKANAN ===");
+
+        // Versi 1 - diskon otomatis jika beli >= 10
+        System.out.println("Indomie x10 (diskon otomatis)");
+        System.out.println("Subtotal : Rp" + indomie.hitungTotalHarga(10));
+        System.out.println("Diskon : Rp" + indomie.hitungDiskon(10));
+        System.out.println("Total : Rp" + indomie.hitungHargaSetelahDiskon(10));
+
         
     }
 }
