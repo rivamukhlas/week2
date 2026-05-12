@@ -1,9 +1,12 @@
+
+// --Main______________________
 public class Main {
     public static void main (String args []){
-        Elektronik mesinCuci = new Elektronik("Samsung", 2000000.0, 20, "Alat Rumah", 5);
-    
-        mesinCuci.setGaransi(0);
-        mesinCuci.tampilInfo();
+
+        Elektronik laptop = new Elektronik("Laptop Asus", 8500000.0, 10, "Asus", 2);
+        Elektronik hp = new Elektronik("HP Samsung", 3200000.0, 25, "Samsung", 1);
+        Makanan indomie = new Makanan("Indomie Goreng", 3500.0, 100, "Mie Instan", "2026-04-30");
+        Makanan roti = new Makanan("Roti Tawar", 8000.0, 50, "Roti", "2026-04-30");
 
     }
 }
